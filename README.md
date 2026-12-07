@@ -39,4 +39,5 @@ Las tareas se almacenan localmente en el navegador. No se necesita backend, pero
 ## Entrega académica
 - Repositorio: https://github.com/N1WDE/ToDoList-App
 - Wireframes y experiencia de usuario: docs/WIREFRAME.md
+- Buena práctica de seguridad XSS: docs/SEGURIDAD.md
 - Instalación y pruebas: docs/PRUEBAS.md
