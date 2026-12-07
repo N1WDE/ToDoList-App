@@ -27,6 +27,7 @@ Abrir la URL local indicada por Vite, normalmente http://localhost:5173.
 | 8 | Buscar por título o descripción | Se muestran coincidencias |
 | 9 | Recargar el navegador | Las tareas permanecen guardadas |
 | 10 | Eliminar una tarea | Desaparece de la lista |
+| 11 | Usar el botón “Probar protección XSS” al crear una tarea y guardar | El texto con etiquetas HTML se muestra literalmente; no aparece una alerta ni se inserta una imagen |
 
 ## Compilar
 ```bash
